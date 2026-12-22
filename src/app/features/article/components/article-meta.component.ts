@@ -19,6 +19,9 @@ import { DefaultImagePipe } from '../../../shared/pipes/default-image.pipe';
         <span class="date">
           {{ article.createdAt | date: 'longDate' }}
         </span>
+        @if (article.wordCount !== undefined) {
+          <span class="word-count"> {{ article.wordCount }} {{ article.wordCount === 1 ? 'word' : 'words' }} </span>
+        }
       </div>
 
       <ng-content></ng-content>

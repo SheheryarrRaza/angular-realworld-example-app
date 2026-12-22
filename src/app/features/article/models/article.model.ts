@@ -11,5 +11,6 @@ export interface Article {
   favorited: boolean;
   favoritesCount: number;
   commentsCount?: number;
+  wordCount?: number;
   author: Profile;
 }
