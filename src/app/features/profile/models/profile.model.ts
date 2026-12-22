@@ -3,4 +3,5 @@ export interface Profile {
   bio: string | null;
   image: string | null;
   following: boolean;
+  writtenArticlesCount?: number;
 }
