@@ -16,6 +16,8 @@
             <img [src]="p.image | defaultImage" class="user-img" />
             <h4>{{ p.username }}</h4>
             <p>{{ p.bio ?? '' }}</p>
+            @let writtenCount = p.writtenArticlesCount ?? 0;
+            <p class="written-articles-count">{{ writtenCount }} {{ writtenCount === 1 ? 'article' : 'articles' }}</p>
             @if (!isUser()) {
               <app-follow-button [profile]="p" (toggle)="onToggleFollowing($event)" />
             }
